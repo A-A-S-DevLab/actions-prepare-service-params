@@ -14,7 +14,7 @@ public class EnvPrepareService : IEnvPrepareService
         actionOutputs.EnvTypePostfix = Constants.Constants.EnvSuffixes[actionOutputs.EnvType];
         
         actionOutputs.InstanceName = actionInputs.InstanceName.Clear() ?? string.Empty;
-        actionOutputs.InstanceNamePostfix = $"-{actionOutputs.InstanceName}";
+        actionOutputs.InstanceNamePostfix = !string.IsNullOrWhiteSpace(actionOutputs.InstanceName) ? $"-{actionOutputs.InstanceName}" : string.Empty;
         
         actionOutputs.RepositoryName = actionInputs.RepositoryName.Clear();
         actionOutputs.RepositoryOwner = actionInputs.RepositoryOwner.Clear();
