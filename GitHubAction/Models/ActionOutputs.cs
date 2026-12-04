@@ -8,11 +8,6 @@ public class ActionOutputs
         HelpText = "Environment type (in lower case)")]
     public string EnvType { get; set; }
     
-    [Option("env_type_postfix",
-        Required = true,
-        HelpText = "Environment tag (in lower case)")]
-    public string EnvTypePostfix { get; set; }
-    
     [Option("repository_owner",
         Required = true,
         HelpText = "Repository owner (in lower case)")]

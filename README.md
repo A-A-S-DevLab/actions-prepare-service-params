@@ -22,7 +22,6 @@ Add this step in your workflow file
 -   name: Move service params to env
     run: |
         echo "ENV_TYPE=${{steps.prepare_service_params.outputs.env_type}}" >> ${GITHUB_ENV}
-        echo "ENV_TYPE_POSTFIX=${{steps.prepare_service_params.outputs.env_type_postfix}}" >> ${GITHUB_ENV}
         echo "REPOSITORY_OWNER=${{steps.prepare_service_params.outputs.repository_owner}}" >> ${GITHUB_ENV}
         echo "REPOSITORY_NAME=${{steps.prepare_service_params.outputs.repository_name}}" >> ${GITHUB_ENV}
         echo "BRANCH_NAME=${{steps.prepare_service_params.outputs.branch_name}}" >> ${GITHUB_ENV}

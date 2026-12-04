@@ -29,8 +29,6 @@ inputs:
 outputs:
     env_type:
         description: 'Environment type (in lower case)'
-    env_type_postfix:
-        description: 'Environment tag (in lower case)'
     repository_owner:
         description: 'Repository owner (in lower case)'
     repository_name:
@@ -56,7 +54,7 @@ outputs:
     instance_name:
         description: 'Instance name (in lower case)'
     instance_name_postfix:
-        description: 'Instance name (in lower case)'
+        description: 'Instance name postfix (in lower case)'
 
 runs:
     using: 'docker'
@@ -74,3 +72,5 @@ runs:
     - ${{ inputs.image_version }}
     - '--server_name'
     - ${{ inputs.server_name }}
+    - '--instance_name'
+    - ${{ inputs.instance_name }}
